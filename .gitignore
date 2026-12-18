@@ -98,3 +98,5 @@ backend/.env
 *.sublime-project
 *.sublime-workspace
 *.code-workspace
+.vercel
+.env*
